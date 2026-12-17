@@ -6,17 +6,17 @@ Free software for chemistry figures and graphs, from the Junfeng Chen Group (Pol
 
 Draw chemical structures, reaction schemes and mechanisms, make graphs and curve fits from your data, and lay them out as journal-ready figures. You can export them as PNG, TIFF, PDF, SVG or PowerPoint slides.
 
-## Download (version 2.24)
+## Download (version 2.25)
 
 Get the files from the **Releases** page (right side of this page, or the *Releases* link), or from **[jfchenpolymer.com/junart-chem](https://jfchenpolymer.com/junart-chem/)**:
 
 | File | For |
 |---|---|
-| `JunArt-Chem-2.24-Windows-x64.zip` | Windows 10 or 11 (64-bit) |
-| `JunArt-Chem-2.24-Mac-AppleSilicon.zip` | Macs with Apple silicon (M1 or later). Intel Macs are not supported. |
-| `JunArt-Chem-2.24-Web.html` | Any computer: download it and double-click to open it in a web browser. Nothing to install. |
-| `JunArt-Chem-2.24-Handbook.pdf` | The user handbook (Part 17 lists what is new) |
-| `JunArt-Chem-2.24-Flyer.pdf` | A one-page flyer |
+| `JunArt-Chem-2.25-Windows-x64.zip` | Windows 10 or 11 (64-bit) |
+| `JunArt-Chem-2.25-Mac-AppleSilicon.zip` | Macs with Apple silicon (M1 or later). Intel Macs are not supported. |
+| `JunArt-Chem-2.25-Web.html` | Any computer: download it and double-click to open it in a web browser. Nothing to install. |
+| `JunArt-Chem-2.25-Handbook.pdf` | The user handbook (Part 17 lists what is new) |
+| `JunArt-Chem-2.25-Flyer.pdf` | A one-page flyer |
 
 Version numbers: each new release raises the second number (2.24, 2.25, 2.26 …).
 
@@ -27,7 +27,7 @@ How to install JunArt Chem and connect it to the Claude and ChatGPT desktop apps
 - [**Windows guide (PDF)**](JunArt-Chem-Install-Guide-Windows.pdf)
 - [**Mac guide (PDF)**](JunArt-Chem-Install-Guide-Mac.pdf)
 
-The guides use the 2.24 file names; the steps are the same for later versions.
+The guides use the 2.25 file names; the steps are the same for later versions.
 
 ## Installing: the security warning is expected
 

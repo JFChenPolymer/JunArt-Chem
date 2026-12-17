@@ -56,5 +56,5 @@ Windows and Mac, and the connector for AI apps), together with its handbook and 
    A later version of JunArt Chem may come with different terms. The terms that came with a copy apply to that
    copy.
 
-JunArt Chem is developed by the J. Chen Group (Polymer Chemistry), Department of Chemistry and Biochemistry,
+JunArt Chem is developed by the Junfeng Chen Group (Polymer Chemistry), Department of Chemistry and Biochemistry,
 University of South Carolina.

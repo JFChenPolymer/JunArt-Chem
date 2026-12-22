@@ -25,9 +25,7 @@ Get the files from the **Releases** page (right side of this page, or the *Relea
 | File | For |
 |---|---|
 | `JunArt-Chem-3.8-Windows-Setup.exe` | Windows 10 or 11 (64-bit): the installer, double-click it |
-| `JunArt-Chem-3.8-Windows-x64.zip` | Windows 10 or 11 (64-bit), the same program without the installer: unzip, then double-click *Install JunArt Chem* |
 | `JunArt-Chem-3.8-Mac-AppleSilicon.pkg` | Macs with Apple silicon (M1 or later): the installer, double-click it. Intel Macs are not supported. |
-| `JunArt-Chem-3.8-Mac-AppleSilicon.zip` | The same Mac app without the installer: unzip, then double-click *Install JunArt Chem.command* |
 | `JunArt-Chem-3.8-Web.html` | Any computer: download it and double-click to open it in a web browser. Nothing to install. |
 | `JunArt-Chem-3.8-Handbook.pdf` | The user handbook (Part 17 is the NMR module; Part 18 lists what is new) |
 | `JunArt-Chem-3.8-Flyer.pdf` | A one-page flyer |

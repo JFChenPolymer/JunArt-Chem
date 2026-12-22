@@ -1,0 +1,57 @@
+{
+ "version": "3.8",
+ "news": {
+  "en": [
+   "Brushes, patterns, attached lines, arcs and Shape Builder",
+   "Words with their own look, text on curves, spelling check",
+   "PDF, AI and EPS files open as editable objects"
+  ],
+  "fr": [
+   "Pinceaux, motifs, lignes attachées, arcs et concepteur de forme",
+   "Mots mis en forme un par un, texte sur courbe, orthographe",
+   "Les fichiers PDF, AI et EPS s’ouvrent en objets modifiables"
+  ],
+  "es": [
+   "Pinceles, motivos, líneas unidas, arcos y creador de formas",
+   "Palabras con formato propio, texto en curvas, ortografía",
+   "Los archivos PDF, AI y EPS se abren como objetos editables"
+  ],
+  "de": [
+   "Pinsel, Muster, Verbindungslinien, Bögen und Formerstellung",
+   "Wörter einzeln gestalten, Text auf Kurven, Rechtschreibung",
+   "PDF-, AI- und EPS-Dateien öffnen als bearbeitbare Objekte"
+  ],
+  "ja": [
+   "ブラシ、パターン、接続線、円弧、シェイプ形成",
+   "単語ごとの書式、曲線上のテキスト、スペルチェック",
+   "PDF、AI、EPS を編集可能なオブジェクトとして開けます"
+  ],
+  "ko": [
+   "브러시, 패턴, 연결선, 호, 도형 구성",
+   "단어별 서식, 곡선 위 텍스트, 맞춤법 검사",
+   "PDF, AI, EPS 파일을 편집 가능한 개체로 열기"
+  ],
+  "zh-CN": [
+   "画笔、图案、连接线、弧形和形状生成器",
+   "单词可单独设置格式、曲线文字、拼写检查",
+   "PDF、AI 和 EPS 文件可作为可编辑对象打开"
+  ]
+ },
+ "files": {
+  "win": {
+   "name": "JunArt-Chem-3.8-Windows-Setup.exe",
+   "size": 126927068,
+   "sha256": "8052db842a2f647aa1627b0cc7788b236f2dc0ebe69bf1c261fdcfdd3276e6a7"
+  },
+  "mac": {
+   "name": "JunArt-Chem-3.8-Mac-AppleSilicon.pkg",
+   "size": 128320438,
+   "sha256": "f72215f44df1793eeb758c98c016ed3ba40df866516c68ab276eb723005711bc"
+  },
+  "web": {
+   "name": "JunArt-Chem-3.8-Web.html",
+   "size": 15382988,
+   "sha256": "6e201c0585c8fdedcbb81c15220c62239b7004165ed2ed29652458f29c4d8546"
+  }
+ }
+}

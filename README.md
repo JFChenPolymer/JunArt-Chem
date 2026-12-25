@@ -6,6 +6,10 @@ Free software for chemistry figures, NMR spectra and graphs, from the Junfeng Ch
 
 Draw chemical structures, reaction schemes and mechanisms; process, analyse and predict NMR spectra; make graphs and curve fits from your data; and lay them out as journal-ready figures. You can export them as PNG, TIFF, PDF, SVG or PowerPoint slides.
 
+New in 3.10: **lights, opacity and many corrections.** One to six lights for 3D bodies and extruded shapes, each with its place and strength; opacity in % for every part of an object in figures and graphs; one display range for all selected NMR spectra; IR, Raman, UV–vis and mass spectra from JCAMP-DX files in the Plot module; all open Plot projects offered again after a crash; 3D models with the stereochemistry of the drawing; and about sixty corrections from a long test on a Mac and a PC (handbook 18.25).
+
+New in 3.9 (never published on its own; it is part of 3.10): **twenty functions for chemistry research.** *Structures:* R/S and E/Z labels, filled rings and highlighted atoms, metal complexes with a bond to a whole ring, a check while you draw, 3D models with a relaxed geometry, and CDXML, SDF, MOL and SMILES files. *Figures:* real 3D bodies (core–shell particles, micelles, vesicles, polymer chains, or your own profile turned into a solid), and **figures inside Word and PowerPoint files that can be edited later**. *Graphs:* histograms, pie charts, stacked columns, contour maps, ternary and reaction energy diagrams, heat maps with cluster trees, comparison of fit functions, many curves in one run, **GPC (Mn, Mw, Đ)** and **DSC/TGA** analysis. *NMR:* aligned stacks and predicted HSQC, HMBC, COSY and TOCSY spectra. Also **Save a Copy** in all three modules, and several files dropped at once open in a tab each (handbook 18.24).
+
 New in 3.8: **nineteen drawing functions.** Words with their own bold, color, size or font; text that wraps at a width, is justified, fills a shape or follows a curve; find and replace; a spelling check that knows chemistry. Arcs, pie slices and rings; lines that stay attached to the objects they connect; smooth curves through points; 17 brushes (a lipid bilayer, DNA, beads, a bottlebrush, a coil …) and your own; Shape Builder. Offset path, over and under crossings for knots and catenanes, objects along a path, blends, patterns and hatching, your own colors that change everywhere at once, and cropping. **PDF, .ai and EPS files open as editable objects.** Claude, ChatGPT and the built-in assistant can do all of it too (handbook 18.23).
 
 New in 3.7 (never published on its own; it is part of 3.8): **JunArt Chem can update itself.** When a newer version is out, a window says what is new; **Update now** downloads it while you work and installs it. **Later** asks again at the next start, *Do not notify me again* turns it off, and **Help ▸ Check for Updates** looks at any time (handbook 10.10). **Tabs can be dragged into another order** in Figure, Plot and NMR.
@@ -18,19 +22,19 @@ New in 3.4: **installers** for Windows and Mac (one file to double-click); one H
 
 New in 3.3 (3.1 and 3.2 were never published): the **NMR module** (JunArt NMR 1.3, built in) for Bruker, JEOL, Varian/Agilent, Magritek and JCAMP-DX data, with AI phase and baseline correction, multiplet analysis and journal-style reports; **Chemistry ▸ Predict NMR Spectrum** for a structure you drew (predicted spectra are drawn in brown); one language setting for all three modules; several tabs can be selected and closed together; and resizing a drawing scales its line widths by default. The automatic NMR analysis was checked on hundreds of public spectra, benchtop and aqueous samples included.
 
-## Download (version 3.8)
+## Download (version 3.10)
 
 Get the files from the **Releases** page (right side of this page, or the *Releases* link), or from **[jfchenpolymer.com/junart-chem](https://jfchenpolymer.com/junart-chem/)**:
 
 | File | For |
 |---|---|
-| `JunArt-Chem-3.8-Windows-Setup.exe` | Windows 10 or 11 (64-bit): the installer, double-click it |
-| `JunArt-Chem-3.8-Mac-AppleSilicon.pkg` | Macs with Apple silicon (M1 or later): the installer, double-click it. Intel Macs are not supported. |
-| `JunArt-Chem-3.8-Web.html` | Any computer: download it and double-click to open it in a web browser. Nothing to install. |
-| `JunArt-Chem-3.8-Handbook.pdf` | The user handbook (Part 17 is the NMR module; Part 18 lists what is new) |
-| `JunArt-Chem-3.8-Flyer.pdf` | A one-page flyer |
+| `JunArt-Chem-3.10-Windows-Setup.exe` | Windows 10 or 11 (64-bit): the installer, double-click it |
+| `JunArt-Chem-3.10-Mac-AppleSilicon.pkg` | Macs with Apple silicon (M1 or later): the installer, double-click it. Intel Macs are not supported. |
+| `JunArt-Chem-3.10-Web.html` | Any computer: download it and double-click to open it in a web browser. Nothing to install. |
+| `JunArt-Chem-3.10-Handbook.pdf` | The user handbook (Part 17 is the NMR module; Part 18 lists what is new) |
+| `JunArt-Chem-3.10-Flyer.pdf` | A one-page flyer |
 
-Version numbers: 3.1 is the first release with the NMR module; later releases raise the second number (3.2, 3.3 … 3.8).
+Version numbers: 3.1 is the first release with the NMR module; later releases raise the second number (3.2, 3.3 … 3.10).
 
 ## Step-by-step guides with troubleshooting
 
@@ -39,7 +43,7 @@ How to install JunArt Chem and connect it to the Claude and ChatGPT desktop apps
 - [**Windows guide (PDF)**](JunArt-Chem-Install-Guide-Windows.pdf)
 - [**Mac guide (PDF)**](JunArt-Chem-Install-Guide-Mac.pdf)
 
-The guides use the 3.8 file names; the steps are the same for later versions.
+The guides use the 3.10 file names; the steps are the same for later versions.
 
 ## Installing: the security warning is expected
 
@@ -47,7 +51,7 @@ JunArt Chem is free. It is not signed with a paid Apple or Microsoft developer c
 
 ### Mac
 
-1. Double-click **JunArt-Chem-3.8-Mac-AppleSilicon.pkg**. macOS says it cannot verify the developer. Click **Done** (not *Move to Trash*).
+1. Double-click **JunArt-Chem-3.10-Mac-AppleSilicon.pkg**. macOS says it cannot verify the developer. Click **Done** (not *Move to Trash*).
 2. Open **Apple menu ▸ System Settings ▸ Privacy & Security**. Scroll down to **Security**, where there is a message about the JunArt Chem installer. Click **Open Anyway**, then confirm with **Open Anyway** and your password or Touch ID.
 - On macOS 14 Sonoma and earlier, you can instead right-click the file, choose **Open**, then click **Open**.
 3. In the installer, click **Continue**, **Agree** and **Install**, and enter your Mac password. If JunArt Chem is open, the installer asks you to quit it.
@@ -55,7 +59,7 @@ JunArt Chem is free. It is not signed with a paid Apple or Microsoft developer c
 
 ### Windows
 
-1. Double-click **JunArt-Chem-3.8-Windows-Setup.exe**.
+1. Double-click **JunArt-Chem-3.10-Windows-Setup.exe**.
 2. If a blue window says **"Windows protected your PC"** (Microsoft Defender SmartScreen), click **More info**, then **Run anyway**.
 3. Click **Next**, **I Agree** and **Finish**. No administrator password is needed: JunArt Chem is installed for your Windows account, with a Start menu and a desktop shortcut.
 4. JunArt Chem opens. Later, start it from the Start menu or the desktop shortcut. To remove it: **Settings ▸ Apps ▸ Installed apps ▸ JunArt Chem ▸ Uninstall**.

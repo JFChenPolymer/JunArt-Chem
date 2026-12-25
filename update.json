@@ -1,57 +1,57 @@
 {
- "version": "3.8",
+ "version": "3.10",
  "news": {
   "en": [
-   "Brushes, patterns, attached lines, arcs and Shape Builder",
-   "Words with their own look, text on curves, spelling check",
-   "PDF, AI and EPS files open as editable objects"
+   "3D molecules and bodies with up to six lights; opacity in %",
+   "Edit figures in Word and PowerPoint files; metal complexes",
+   "GPC, DSC, TGA, contour and energy diagrams; 60 corrections"
   ],
   "fr": [
-   "Pinceaux, motifs, lignes attachées, arcs et concepteur de forme",
-   "Mots mis en forme un par un, texte sur courbe, orthographe",
-   "Les fichiers PDF, AI et EPS s’ouvrent en objets modifiables"
+   "Molécules et corps 3D, jusqu’à six lumières ; opacité en %",
+   "Figures modifiables dans Word et PowerPoint ; complexes métalliques",
+   "GPC, DSC, ATG, contours, diagrammes d’énergie ; 60 corrections"
   ],
   "es": [
-   "Pinceles, motivos, líneas unidas, arcos y creador de formas",
-   "Palabras con formato propio, texto en curvas, ortografía",
-   "Los archivos PDF, AI y EPS se abren como objetos editables"
+   "Moléculas y cuerpos 3D con hasta seis luces; opacidad en %",
+   "Editar figuras en Word y PowerPoint; complejos metálicos",
+   "GPC, DSC, TGA, contornos, diagramas de energía; 60 correcciones"
   ],
   "de": [
-   "Pinsel, Muster, Verbindungslinien, Bögen und Formerstellung",
-   "Wörter einzeln gestalten, Text auf Kurven, Rechtschreibung",
-   "PDF-, AI- und EPS-Dateien öffnen als bearbeitbare Objekte"
+   "3D-Moleküle und -Körper mit bis zu sechs Lichtern; Deckkraft in %",
+   "Abbildungen in Word und PowerPoint bearbeiten; Metallkomplexe",
+   "GPC, DSC, TGA, Kontur- und Energiediagramme; 60 Korrekturen"
   ],
   "ja": [
-   "ブラシ、パターン、接続線、円弧、シェイプ形成",
-   "単語ごとの書式、曲線上のテキスト、スペルチェック",
-   "PDF、AI、EPS を編集可能なオブジェクトとして開けます"
+   "3D 分子と立体に最大 6 個の光源、不透明度を % で設定",
+   "Word や PowerPoint の図を後から編集、金属錯体",
+   "GPC、DSC、TGA、等高線図、エネルギー図、60 件の修正"
   ],
   "ko": [
-   "브러시, 패턴, 연결선, 호, 도형 구성",
-   "단어별 서식, 곡선 위 텍스트, 맞춤법 검사",
-   "PDF, AI, EPS 파일을 편집 가능한 개체로 열기"
+   "3D 분자와 입체에 조명 최대 여섯 개, 불투명도 %",
+   "Word와 PowerPoint 안의 그림 편집, 금속 착물",
+   "GPC, DSC, TGA, 등고선도, 에너지 도표, 60가지 수정"
   ],
   "zh-CN": [
-   "画笔、图案、连接线、弧形和形状生成器",
-   "单词可单独设置格式、曲线文字、拼写检查",
-   "PDF、AI 和 EPS 文件可作为可编辑对象打开"
+   "三维分子和形体最多可设六个光源；不透明度以 % 设置",
+   "可编辑 Word 和 PowerPoint 文件中的图；金属配合物",
+   "GPC、DSC、TGA、等高线图和能量图；60 处修正"
   ]
  },
  "files": {
   "win": {
-   "name": "JunArt-Chem-3.8-Windows-Setup.exe",
-   "size": 126927068,
-   "sha256": "8052db842a2f647aa1627b0cc7788b236f2dc0ebe69bf1c261fdcfdd3276e6a7"
+   "name": "JunArt-Chem-3.10-Windows-Setup.exe",
+   "size": 129201194,
+   "sha256": "6dfe1106da954ea8661dc203f0677f635da0e2ca13c5593b96f3430415b60df4"
   },
   "mac": {
-   "name": "JunArt-Chem-3.8-Mac-AppleSilicon.pkg",
-   "size": 128320438,
-   "sha256": "f72215f44df1793eeb758c98c016ed3ba40df866516c68ab276eb723005711bc"
+   "name": "JunArt-Chem-3.10-Mac-AppleSilicon.pkg",
+   "size": 128956196,
+   "sha256": "de95e221ccd4e6dbae1a91768e007a63bd124ec5d3e1cf1b6cb61690c4fa867e"
   },
   "web": {
-   "name": "JunArt-Chem-3.8-Web.html",
-   "size": 15382988,
-   "sha256": "6e201c0585c8fdedcbb81c15220c62239b7004165ed2ed29652458f29c4d8546"
+   "name": "JunArt-Chem-3.10-Web.html",
+   "size": 16739469,
+   "sha256": "74c34bbd0d9eb6f08904f98fc6c5c1066bdbdb1e535622770070c5940f176a75"
   }
  }
 }

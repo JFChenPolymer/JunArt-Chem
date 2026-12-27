@@ -1,57 +1,57 @@
 {
- "version": "3.11",
+ "version": "3.12",
  "news": {
   "en": [
-   "Copy into Word or PowerPoint; double-click there opens it here",
-   "Save writes it back into the document: figures, graphs, NMR",
-   "Without JunArt Chem it stays a normal picture"
+   "Double-click a figure in Word or PowerPoint: it opens here",
+   "Word on the Mac: pasting works again",
+   "Windows: graphs and NMR pages paste as objects, also in Word"
   ],
   "fr": [
-   "Copier dans Word ou PowerPoint ; un double-clic l’ouvre ici",
-   "Enregistrer met à jour le document : figures, graphes, RMN",
-   "Sans JunArt Chem, cela reste une image normale"
+   "Double-clic sur une figure dans Word ou PowerPoint : elle s’ouvre ici",
+   "Word sur Mac : le collage fonctionne à nouveau",
+   "Windows : graphes et pages RMN collés comme objets, aussi dans Word"
   ],
   "es": [
-   "Copiar en Word o PowerPoint; un doble clic lo abre aquí",
-   "Guardar lo actualiza en el documento: figuras, gráficos, RMN",
-   "Sin JunArt Chem sigue siendo una imagen normal"
+   "Doble clic en una figura de Word o PowerPoint: se abre aquí",
+   "Word en Mac: pegar funciona de nuevo",
+   "Windows: gráficos y RMN se pegan como objetos, también en Word"
   ],
   "de": [
-   "In Word oder PowerPoint kopieren; Doppelklick öffnet es hier",
-   "Sichern schreibt es ins Dokument zurück: Abbildungen, Graphen, NMR",
-   "Ohne JunArt Chem bleibt es ein normales Bild"
+   "Doppelklick auf eine Abbildung in Word oder PowerPoint öffnet sie hier",
+   "Word auf dem Mac: Einfügen funktioniert wieder",
+   "Windows: Graphen und NMR-Seiten als Objekte, auch in Word"
   ],
   "ja": [
-   "Word や PowerPoint に貼り付け、ダブルクリックでここに開く",
-   "保存すると文書に書き戻す：図、グラフ、NMR",
-   "JunArt Chem がなくても普通の画像として表示"
+   "Word や PowerPoint の図をダブルクリックするとここで開く",
+   "Mac の Word：貼り付けが再び可能に",
+   "Windows：グラフと NMR をオブジェクトとして貼り付け（Word も）"
   ],
   "ko": [
-   "Word나 PowerPoint에 붙여넣고 더블 클릭하면 여기서 열림",
-   "저장하면 문서에 다시 기록: 그림, 그래프, NMR",
-   "JunArt Chem이 없어도 일반 그림으로 표시"
+   "Word나 PowerPoint의 그림을 더블 클릭하면 여기서 열림",
+   "Mac용 Word: 붙여넣기가 다시 작동",
+   "Windows: 그래프와 NMR을 개체로 붙여넣기(Word 포함)"
   ],
   "zh-CN": [
-   "复制到 Word 或 PowerPoint，双击即可在此打开",
-   "保存后写回文档：图形、图表、NMR",
-   "没有 JunArt Chem 时仍是普通图片"
+   "双击 Word 或 PowerPoint 中的图形，即可在此打开",
+   "Mac 版 Word：粘贴恢复正常",
+   "Windows：图表和 NMR 页面以对象粘贴，Word 也可以"
   ]
  },
  "files": {
   "win": {
-   "name": "JunArt-Chem-3.11-Windows-Setup.exe",
-   "size": 129285322,
-   "sha256": "1433c78602c5317bd4df57574952a8a954bf116c975de24248ead31faeb42a38"
+   "name": "JunArt-Chem-3.12-Windows-Setup.exe",
+   "size": 129229041,
+   "sha256": "3ebf65e88555d64524dacafe0339dcf52de0f92023b2e8d4facd7a939d52aa59"
   },
   "mac": {
-   "name": "JunArt-Chem-3.11-Mac-AppleSilicon.pkg",
-   "size": 129009440,
-   "sha256": "9335fce083887a65cc61b01df83dc2596464f033f992ea20005b930cd81670bb"
+   "name": "JunArt-Chem-3.12-Mac-AppleSilicon.pkg",
+   "size": 129013004,
+   "sha256": "49ef53d76c54cc0c154cccb6f800b7bb1546f20c948bd315ca69d472a8e54f51"
   },
   "web": {
-   "name": "JunArt-Chem-3.11-Web.html",
-   "size": 16814848,
-   "sha256": "a8fa8269c30c188c081bfbae30d2f810c775e078a40919a542b8af4dc8203fc5"
+   "name": "JunArt-Chem-3.12-Web.html",
+   "size": 16818432,
+   "sha256": "bd3415a964f0f25c942d7858f72bac26665599b1c566c216abed5f2165cca421"
   }
  }
 }

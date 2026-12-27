@@ -1,57 +1,57 @@
 {
- "version": "3.10",
+ "version": "3.11",
  "news": {
   "en": [
-   "3D molecules and bodies with up to six lights; opacity in %",
-   "Edit figures in Word and PowerPoint files; metal complexes",
-   "GPC, DSC, TGA, contour and energy diagrams; 60 corrections"
+   "Copy into Word or PowerPoint; double-click there opens it here",
+   "Save writes it back into the document: figures, graphs, NMR",
+   "Without JunArt Chem it stays a normal picture"
   ],
   "fr": [
-   "Molécules et corps 3D, jusqu’à six lumières ; opacité en %",
-   "Figures modifiables dans Word et PowerPoint ; complexes métalliques",
-   "GPC, DSC, ATG, contours, diagrammes d’énergie ; 60 corrections"
+   "Copier dans Word ou PowerPoint ; un double-clic l’ouvre ici",
+   "Enregistrer met à jour le document : figures, graphes, RMN",
+   "Sans JunArt Chem, cela reste une image normale"
   ],
   "es": [
-   "Moléculas y cuerpos 3D con hasta seis luces; opacidad en %",
-   "Editar figuras en Word y PowerPoint; complejos metálicos",
-   "GPC, DSC, TGA, contornos, diagramas de energía; 60 correcciones"
+   "Copiar en Word o PowerPoint; un doble clic lo abre aquí",
+   "Guardar lo actualiza en el documento: figuras, gráficos, RMN",
+   "Sin JunArt Chem sigue siendo una imagen normal"
   ],
   "de": [
-   "3D-Moleküle und -Körper mit bis zu sechs Lichtern; Deckkraft in %",
-   "Abbildungen in Word und PowerPoint bearbeiten; Metallkomplexe",
-   "GPC, DSC, TGA, Kontur- und Energiediagramme; 60 Korrekturen"
+   "In Word oder PowerPoint kopieren; Doppelklick öffnet es hier",
+   "Sichern schreibt es ins Dokument zurück: Abbildungen, Graphen, NMR",
+   "Ohne JunArt Chem bleibt es ein normales Bild"
   ],
   "ja": [
-   "3D 分子と立体に最大 6 個の光源、不透明度を % で設定",
-   "Word や PowerPoint の図を後から編集、金属錯体",
-   "GPC、DSC、TGA、等高線図、エネルギー図、60 件の修正"
+   "Word や PowerPoint に貼り付け、ダブルクリックでここに開く",
+   "保存すると文書に書き戻す：図、グラフ、NMR",
+   "JunArt Chem がなくても普通の画像として表示"
   ],
   "ko": [
-   "3D 분자와 입체에 조명 최대 여섯 개, 불투명도 %",
-   "Word와 PowerPoint 안의 그림 편집, 금속 착물",
-   "GPC, DSC, TGA, 등고선도, 에너지 도표, 60가지 수정"
+   "Word나 PowerPoint에 붙여넣고 더블 클릭하면 여기서 열림",
+   "저장하면 문서에 다시 기록: 그림, 그래프, NMR",
+   "JunArt Chem이 없어도 일반 그림으로 표시"
   ],
   "zh-CN": [
-   "三维分子和形体最多可设六个光源；不透明度以 % 设置",
-   "可编辑 Word 和 PowerPoint 文件中的图；金属配合物",
-   "GPC、DSC、TGA、等高线图和能量图；60 处修正"
+   "复制到 Word 或 PowerPoint，双击即可在此打开",
+   "保存后写回文档：图形、图表、NMR",
+   "没有 JunArt Chem 时仍是普通图片"
   ]
  },
  "files": {
   "win": {
-   "name": "JunArt-Chem-3.10-Windows-Setup.exe",
-   "size": 129201194,
-   "sha256": "6dfe1106da954ea8661dc203f0677f635da0e2ca13c5593b96f3430415b60df4"
+   "name": "JunArt-Chem-3.11-Windows-Setup.exe",
+   "size": 129285322,
+   "sha256": "1433c78602c5317bd4df57574952a8a954bf116c975de24248ead31faeb42a38"
   },
   "mac": {
-   "name": "JunArt-Chem-3.10-Mac-AppleSilicon.pkg",
-   "size": 128956196,
-   "sha256": "de95e221ccd4e6dbae1a91768e007a63bd124ec5d3e1cf1b6cb61690c4fa867e"
+   "name": "JunArt-Chem-3.11-Mac-AppleSilicon.pkg",
+   "size": 129009440,
+   "sha256": "9335fce083887a65cc61b01df83dc2596464f033f992ea20005b930cd81670bb"
   },
   "web": {
-   "name": "JunArt-Chem-3.10-Web.html",
-   "size": 16739469,
-   "sha256": "74c34bbd0d9eb6f08904f98fc6c5c1066bdbdb1e535622770070c5940f176a75"
+   "name": "JunArt-Chem-3.11-Web.html",
+   "size": 16814848,
+   "sha256": "a8fa8269c30c188c081bfbae30d2f810c775e078a40919a542b8af4dc8203fc5"
   }
  }
 }
